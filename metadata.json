@@ -1,0 +1,6 @@
+{
+  "name": "NextGenTV",
+  "description": "High-performance native Android TV live streaming interface with D-pad navigation, pre-cached hero backdrops, and Media3/ExoPlayer hooks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

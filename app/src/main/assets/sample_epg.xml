@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="NextGenTV Sample Guide">
+  <channel id="starplus.in"><display-name>StarPlus HD</display-name></channel>
+  <channel id="zeebusiness.in"><display-name>Zee Business</display-name></channel>
+  <channel id="cnbctv18.in"><display-name>CNBC TV18</display-name></channel>
+  <channel id="etnow.in"><display-name>ET Now</display-name></channel>
+  <channel id="cnbcawaaz.in"><display-name>CNBC Awaaz</display-name></channel>
+  <channel id="aajtak.in"><display-name>Aaj Tak</display-name></channel>
+  <channel id="ndtv24x7.in"><display-name>NDTV 24x7</display-name></channel>
+  <channel id="colors.in"><display-name>Colors HD</display-name></channel>
+  <channel id="9xm.in"><display-name>9XM</display-name></channel>
+  <channel id="mtvbeats.in"><display-name>MTV Beats</display-name></channel>
+  <channel id="sonymax.in"><display-name>Sony Max</display-name></channel>
+  <channel id="stargold.in"><display-name>Star Gold</display-name></channel>
+  <channel id="zeetv.in"><display-name>Zee TV</display-name></channel>
+  <channel id="colors.serials.in"><display-name>Colors HD</display-name></channel>
+  <channel id="animeone.jp"><display-name>Anime One</display-name></channel>
+  <channel id="animax.jp"><display-name>Animax</display-name></channel>
+
+  <!-- StarPlus HD -->
+  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="starplus.in">
+    <title>Yeh Rishta Kya Kehlata Hai</title>
+    <desc>Different generations discover love in unique ways, shaping a story that evolves with time, reflecting tradition, change and the constant pull of family.</desc>
+    <category>Drama</category>
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="starplus.in">
+    <title>Anupamaa</title>
+    <desc>A resilient woman redefines her identity and charts a bold new chapter while keeping her family grounded in empathy and courage.</desc>
+    <category>Drama</category>
+  </programme>
+
+  <!-- Business -->
+  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="zeebusiness.in">
+    <title>Market Closing Bell</title>
+    <desc>Live Sensex and Nifty analysis with veteran market strategists breaking down earnings, sectoral trends, and retail investor takeaways.</desc>
+    <category>Business</category>
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="zeebusiness.in">
+    <title>Bazaar Pulse Live</title>
+    <desc>Afternoon equity desk check covering banking movers, commodities, and macro global cues before the European open.</desc>
+    <category>Business</category>
+  </programme>
+
+  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="cnbctv18.in">
+    <title>Bazaar Morning Call</title>
+    <desc>Real-time equity desk updates, global cues, and institutional interviews covering banking, tech, and infrastructure markets.</desc>
+    <category>Business</category>
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="cnbctv18.in">
+    <title>Midcap Radar</title>
+    <desc>Focused coverage of high-growth midcap earnings, quarterly guidance, and brokerage upgrades across sectors.</desc>
+    <category>Business</category>
+  </programme>
+
+  <programme start="20270101093000 +0000" stop="20270101103000 +0000" channel="etnow.in">
+    <title>Rise With India</title>
+    <desc>Macro policy briefings, startup founders, and live commodity movements tracking India's fastest-growing sectors.</desc>
+    <category>Business</category>
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101113000 +0000" channel="etnow.in">
+    <title>Startup Central</title>
+    <desc>Founders, venture investors, and fintech leaders unpack fresh funding rounds and product launches.</desc>
+    <category>Business</category>
+  </programme>
+
+  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="cnbcawaaz.in">
+    <title>Pehla Sauda Live</title>
+    <desc>Practical personal finance, mutual fund picks, and intraday trading strategies explained in crisp, clear market language.</desc>
+    <category>Business</category>
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="cnbcawaaz.in">
+    <title>Awaaz Samachar</title>
+    <desc>Top corporate announcements, consumer inflation watch, and market outlook for the afternoon session.</desc>
+    <category>Business</category>
+  </programme>
+
+  <!-- News & Entertainment -->
+  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="aajtak.in">
+    <title>Nonstop 100 Headlines</title>
+    <desc>Rapid-fire national bulletins, live bureau reports, and breaking developments from across every major city.</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="aajtak.in">
+    <title>Desh Ka Bulletin</title>
+    <desc>In-depth correspondents report live on weather alerts, infrastructure projects, and national policy updates.</desc>
+    <category>News</category>
+  </programme>
+
+  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="ndtv24x7.in">
+    <title>The Morning Desk</title>
+    <desc>In-depth reporting on science, economy, world affairs, and civic developments with calm, balanced newsroom coverage.</desc>
+    <category>News</category>
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="ndtv24x7.in">
+    <title>World View 360</title>
+    <desc>International correspondents connect global markets, climate diplomacy, and technology breakthroughs.</desc>
+    <category>News</category>
+  </programme>
+
+  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="colors.in">
+    <title>Mangal Lakshmi</title>
+    <desc>Heartwarming family storytelling spotlighting resilience, sisterhood, and everyday courage in modern India.</desc>
+    <category>Drama</category>
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="colors.in">
+    <title>Udaariyaan</title>
+    <desc>Ambition and love collide as dreams of building a life abroad meet deep roots at home.</desc>
+    <category>Drama</category>
+  </programme>
+
+  <!-- Music -->
+  <programme start="20270101100000 +0000" stop="20270101110000 +0000" channel="9xm.in">
+    <title>Morning Beats Nonstop</title>
+    <desc>High-energy chartbusters, fresh indie drops, and iconic Bollywood anthems back-to-back with zero commercial breaks.</desc>
+    <category>Music</category>
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101120000 +0000" channel="9xm.in">
+    <title>Top 20 Countdown</title>
+    <desc>This week's biggest viral soundtracks, dance tracks, and acoustic hits curated live.</desc>
+    <category>Music</category>
+  </programme>
+
+  <programme start="20270101093000 +0000" stop="20270101103000 +0000" channel="mtvbeats.in">
+    <title>Acoustic Chill Session</title>
+    <desc>Hand-curated unplugged performances, lo-fi remixes, and studio sessions crafted for relaxed living room listening.</desc>
+    <category>Music</category>
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101113000 +0000" channel="mtvbeats.in">
+    <title>Retro Classics</title>
+    <desc>Timeless 90s and 2000s melodies remastered with crisp stereo fidelity for all-day replay.</desc>
+    <category>Music</category>
+  </programme>
+
+  <!-- Movies -->
+  <programme start="20270101090000 +0000" stop="20270101113000 +0000" channel="sonymax.in">
+    <title>Matinee Blockbuster</title>
+    <desc>Widescreen theatrical hits featuring gripping action, sweeping drama, and remastered surround audio.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme start="20270101113000 +0000" stop="20270101140000 +0000" channel="sonymax.in">
+    <title>Cinema Premiere</title>
+    <desc>Award-winning box office drama presented uncut with vivid HDR grading.</desc>
+    <category>Movies</category>
+  </programme>
+
+  <programme start="20270101093000 +0000" stop="20270101120000 +0000" channel="stargold.in">
+    <title>Golden Premiere</title>
+    <desc>Critically acclaimed dramas and family epics presented in crisp high definition for big-screen viewing.</desc>
+    <category>Movies</category>
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101143000 +0000" channel="stargold.in">
+    <title>Action Arena</title>
+    <desc>High-tempo stunt thrillers and ensemble adventures back-to-back in widescreen.</desc>
+    <category>Movies</category>
+  </programme>
+
+  <!-- Serials -->
+  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="zeetv.in">
+    <title>Kundali Bhagya</title>
+    <desc>Entwined destinies, unexpected reunions, and enduring loyalty unfold across generations in this prime-time saga.</desc>
+    <category>Serials</category>
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="zeetv.in">
+    <title>Kumkum Bhagya</title>
+    <desc>Classic family romance tested by misunderstandings, ambition, and unwavering devotion.</desc>
+    <category>Serials</category>
+  </programme>
+
+  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="colors.serials.in">
+    <title>Parineetii</title>
+    <desc>A moving portrait of friendship tested by duty, ambition, and the quiet choices that reshape every relationship.</desc>
+    <category>Serials</category>
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="colors.serials.in">
+    <title>Shiv Shakti</title>
+    <desc>Mythological storytelling brought to life with orchestral score and cinematic production design.</desc>
+    <category>Serials</category>
+  </programme>
+
+  <!-- Anime -->
+  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="animeone.jp">
+    <title>Starlight Chronicles</title>
+    <desc>Young travelers cross floating archipelagos beneath an endless twilight sky in search of a forgotten melody.</desc>
+    <category>Anime</category>
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="animeone.jp">
+    <title>Skybound Echoes</title>
+    <desc>An apprentice pilot unlocks ancient wind-gates connecting isolated cloud kingdoms.</desc>
+    <category>Anime</category>
+  </programme>
+
+  <programme start="20270101100000 +0000" stop="20270101103000 +0000" channel="animax.jp">
+    <title>Horizon Zero Blade</title>
+    <desc>Precision animation and soaring orchestral scores drive a high-stakes fantasy adventure across uncharted peaks.</desc>
+    <category>Anime</category>
+  </programme>
+  <programme start="20270101103000 +0000" stop="20270101110000 +0000" channel="animax.jp">
+    <title>Neon Drift GP</title>
+    <desc>Midnight street racers push experimental hover-bikes along rain-slick coastal viaducts.</desc>
+    <category>Anime</category>
+  </programme>
+</tv>

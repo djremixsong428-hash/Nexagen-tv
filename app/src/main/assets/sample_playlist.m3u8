@@ -1,0 +1,33 @@
+#EXTM3U x-tvg-url="asset://sample_epg.xml"
+#EXTINF:-1 tvg-id="starplus.in" tvg-name="StarPlus HD" tvg-chno="101" tvg-logo="drawable://logo_starplus" group-title="Featured" region="INDIA TV" backdrop="img_hero_mountains",StarPlus HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="zeebusiness.in" tvg-name="Zee Business" tvg-chno="29" tvg-logo="drawable://logo_zee_business" group-title="Business" region="INDIA TV" backdrop="img_hero_cinema",Zee Business
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="cnbctv18.in" tvg-name="CNBC TV18" tvg-chno="30" tvg-logo="drawable://logo_cnbc_tv18" group-title="Business" region="INDIA TV" backdrop="img_hero_cinema",CNBC TV18
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="etnow.in" tvg-name="ET Now" tvg-chno="54" tvg-logo="drawable://logo_et_now" group-title="Business" region="INDIA TV" backdrop="img_hero_mountains",ET Now
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="cnbcawaaz.in" tvg-name="CNBC Awaaz" tvg-chno="55" tvg-logo="drawable://logo_cnbc_awaaz" group-title="Business" region="INDIA TV" backdrop="img_hero_cinema",CNBC Awaaz
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="aajtak.in" tvg-name="Aaj Tak" tvg-chno="12" tvg-logo="drawable://logo_aaj_tak" group-title="INDIA TV" region="INDIA TV" backdrop="img_hero_cinema",Aaj Tak
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="ndtv24x7.in" tvg-name="NDTV 24x7" tvg-chno="18" tvg-logo="drawable://logo_ndtv" group-title="INDIA TV" region="GLOBAL" backdrop="img_hero_mountains",NDTV 24x7
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="colors.in" tvg-name="Colors HD" tvg-chno="104" tvg-logo="drawable://logo_colors" group-title="INDIA TV" region="SOUTH ASIA" backdrop="img_hero_stage",Colors HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="9xm.in" tvg-name="9XM" tvg-chno="210" tvg-logo="drawable://logo_9xm" group-title="Music" region="INDIA TV" backdrop="img_hero_stage",9XM
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="mtvbeats.in" tvg-name="MTV Beats" tvg-chno="214" tvg-logo="drawable://logo_mtv_beats" group-title="Music" region="GLOBAL" backdrop="img_hero_stage",MTV Beats
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="sonymax.in" tvg-name="Sony Max" tvg-chno="302" tvg-logo="drawable://logo_sony_max" group-title="Movies" region="INDIA TV" backdrop="img_hero_cinema",Sony Max
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="stargold.in" tvg-name="Star Gold" tvg-chno="305" tvg-logo="drawable://logo_star_gold" group-title="Movies" region="SOUTH ASIA" backdrop="img_hero_mountains",Star Gold
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="zeetv.in" tvg-name="Zee TV" tvg-chno="401" tvg-logo="drawable://logo_zee_tv" group-title="Serials" region="INDIA TV" backdrop="img_hero_mountains",Zee TV
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="colors.serials.in" tvg-name="Colors Serials" tvg-chno="404" tvg-logo="drawable://logo_colors" group-title="Serials" region="INDIA TV" backdrop="img_hero_stage",Colors HD
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="animeone.jp" tvg-name="Anime One" tvg-chno="501" tvg-logo="drawable://logo_anime_one" group-title="Anime" region="GLOBAL" backdrop="img_hero_stage",Anime One
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+#EXTINF:-1 tvg-id="animax.jp" tvg-name="Animax" tvg-chno="508" tvg-logo="drawable://logo_animax" group-title="Anime" region="GLOBAL" backdrop="img_hero_stage",Animax
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
